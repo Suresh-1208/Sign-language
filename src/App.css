@@ -1,0 +1,214 @@
+/* ==============================
+   Global Styling
+   ============================== */
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #2d2d2d;
+  line-height: 1.5;
+}
+
+/* Headings & Titles */
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #222;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+/* ==============================
+   Labels & Text
+   ============================== */
+.label-style {
+  display: block;
+  font-weight: 600;
+  margin: 14px 0 8px;
+  font-size: 14px;
+  color: #333;
+  letter-spacing: 0.3px;
+}
+
+/* Status badge for speech recognition */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.status-on {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-off {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* ==============================
+   Input Areas
+   ============================== */
+.input-style {
+  border: 1px solid #cfd6e0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  resize: none;
+  margin-bottom: 14px;
+  background: #fff;
+  transition: all 0.25s ease-in-out;
+}
+
+.input-style:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 6px rgba(13, 110, 253, 0.5);
+}
+
+/* ==============================
+   Buttons
+   ============================== */
+.btn-style {
+  margin-top: 8px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease-in-out;
+  padding: 8px 14px;
+}
+
+.btn-style:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn-style:active {
+  transform: scale(0.97);
+}
+
+.btn-start {
+  margin-top: 12px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Color variants */
+.btn-primary {
+  background: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #0b5ed7;
+}
+
+.btn-danger {
+  background: #dc3545;
+  border: none;
+}
+
+.btn-success {
+  background: #198754;
+  border: none;
+}
+
+/* Row of buttons */
+.space-between {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+/* ==============================
+   Canvas & 3D Area
+   ============================== */
+#canvas {
+  width: 100%;
+  height: 100%;
+  background: #e9eef5;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px;
+}
+
+/* ==============================
+   Avatar Section
+   ============================== */
+.bot-label {
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #111;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bot-image {
+  border-radius: 14px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border 0.25s ease;
+}
+
+.bot-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  border: 2px solid #0d6efd;
+}
+
+.bot-image:active {
+  transform: scale(0.98);
+}
+
+/* ==============================
+   Sliders
+   ============================== */
+.rc-slider {
+  margin: 12px 0;
+}
+
+.rc-slider-handle {
+  border: solid 2px #0d6efd !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-top: -6px !important;
+  background: #fff !important;
+}
+
+.rc-slider-track {
+  background-color: #0d6efd !important;
+  height: 6px !important;
+}
+
+.rc-slider-rail {
+  background-color: #ddd !important;
+  height: 6px !important;
+}
+
+/* ==============================
+   Utility Classes
+   ============================== */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-muted { color: #6c757d; }
+.rounded { border-radius: 12px; }
+.shadow-sm { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.shadow-lg { box-shadow: 0 6px 18px rgba(0,0,0,0.2); }
+.mt-20 { margin-top: 20px; }
+.mb-20 { margin-bottom: 20px; }

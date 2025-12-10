@@ -1,0 +1,127 @@
+/* Vibrant Convert Page Styles */
+.convert-container {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf9 100%);
+  min-height: 100vh;
+}
+
+.control-card {
+  background: white;
+  border: 1px solid #eef2ff;
+}
+
+.settings-card {
+  background: white;
+  border: 1px solid #eef2ff;
+}
+
+.control-label {
+  color: #4361ee;
+}
+
+.input-vibrant {
+  border: 2px solid #e0e7ff;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.input-vibrant:focus {
+  border-color: #4361ee;
+  box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+}
+
+.btn-mic-start {
+  background: linear-gradient(to right, #4cc9f0, #4895ef);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+.btn-mic-stop {
+  background: linear-gradient(to right, #f72585, #b5179e);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+.btn-clear {
+  background: linear-gradient(to right, #7209b7, #560bad);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+.btn-animate {
+  background: linear-gradient(to right, #06d6a0, #118ab2);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-animate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(6, 214, 160, 0.3);
+}
+
+.bot-select {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 12px;
+  transition: all 0.2s;
+  text-align: center;
+  border: 2px solid transparent;
+}
+
+.bot-select:hover {
+  background: #f0f7ff;
+}
+
+.bot-select.selected {
+  border-color: #4361ee;
+  background: #eef4ff;
+  box-shadow: 0 4px 8px rgba(67, 97, 238, 0.15);
+}
+
+.bot-name {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #4361ee;
+}
+
+.slider-vibrant {
+  height: 8px;
+  background: #e0e7ff;
+  border-radius: 4px;
+}
+
+.slider-vibrant .slider-track {
+  background: #4361ee !important;
+  height: 8px !important;
+  border-radius: 4px !important;
+}
+
+.slider-vibrant .slider-thumb {
+  width: 20px !important;
+  height: 20px !important;
+  background: white !important;
+  border: 3px solid #4361ee !important;
+  border-radius: 50% !important;
+  top: -6px !important;
+}
+
+.canvas-container {
+  border-radius: 16px !important;
+  overflow: hidden;
+  background: #f8fafc;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}

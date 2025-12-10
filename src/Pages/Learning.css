@@ -1,0 +1,127 @@
+/* === General Layout === */
+.container-fluid {
+  padding: 20px;
+  background: linear-gradient(135deg, #f9f9f9, #eef2f7);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.row {
+  margin-bottom: 20px;
+}
+
+/* === Section Headings === */
+.heading {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #333;
+  margin: 15px 0;
+  text-transform: uppercase;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+}
+
+/* === Buttons for Alphabets & Words === */
+.signs {
+  margin: 8px 0;
+  padding: 12px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  background: #ffffff;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  color: #007bff;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.signs:hover {
+  background: #007bff;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.signs:active {
+  transform: scale(0.97);
+}
+
+/* === Canvas Styling === */
+#canvas {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px solid #ddd;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  height: calc(100vh - 100px);
+  background: #fafafa;
+}
+
+/* === Avatar Images === */
+.bot-image {
+  margin: 10px 0;
+  cursor: pointer;
+  border-radius: 15px;
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.bot-image:hover {
+  transform: scale(1.05);
+  border: 3px solid #007bff;
+}
+
+.bot-image:active {
+  transform: scale(0.97);
+}
+
+/* === Avatar & Sliders Label === */
+.bot-label {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #444;
+  text-align: center;
+}
+
+.label-style {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 15px;
+  text-align: center;
+  color: #333;
+}
+
+/* === Slider Styling === */
+input[type=range],
+.react-input-slider {
+  margin-top: 5px;
+  width: 90% !important;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/* === Responsive Design === */
+@media (max-width: 992px) {
+  #canvas {
+    height: 400px;
+  }
+  .heading {
+    font-size: 1.3rem;
+  }
+  .signs {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .col-md-3, .col-md-7, .col-md-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  #canvas {
+    height: 350px;
+  }
+}
